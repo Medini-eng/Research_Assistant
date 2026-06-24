@@ -16,7 +16,7 @@ Chatbot.init({
 
         chatWindow: {
             welcomeMessage:
-                "Hello 👋 I am your HR Policy Assistant. How can I help you today?",
+                "Hello 👋 I am your Research Assistant. How can I help you today? with your research joureny...!",
 
             backgroundColor: "#ffffff",
 
