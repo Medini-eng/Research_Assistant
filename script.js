@@ -1,7 +1,7 @@
 import Chatbot from "https://cdn.jsdelivr.net/npm/flowise-embed/dist/web.js";
 
 Chatbot.init({
-    chatflowid: "f35949e6-c28b-4a30-bb4a-a3ab18db5be8",
+    chatflowid: "5271256a-b54a-443a-b1c6-6b1b007616ea",
     apiHost: "https://cloud.flowiseai.com",
 
     chatflowConfig: {},
